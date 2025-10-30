@@ -1,0 +1,25 @@
+data-produk.json :
+
+[
+  {
+    "id": 1,
+    "nama": "Headset Bluetooth",
+    "harga": 350000,
+    "stok": 50,
+    "gambarUrl": "https://example.com/headset.jpg"
+  },
+  {
+    "id": 2,
+    "nama": "Keyboard Mekanik",
+    "harga": 800000,
+    "stok": 25,
+    "gambarUrl": "https://example.com/keyboard.jpg"
+  },
+  {
+    "id": 3,
+    "nama": "Mouse Wireless",
+    "harga": 200000,
+    "stok": 100,
+    "gambarUrl": "https://example.com/mouse.jpg"
+  }
+]
